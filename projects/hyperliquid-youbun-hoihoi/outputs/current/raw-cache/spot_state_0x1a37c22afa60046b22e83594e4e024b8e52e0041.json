@@ -1,1 +1,1 @@
-{"balances": [], "tokenToAvailableAfterMaintenance": [[0, "0.0"]]}
+{"balances": [{"coin": "USDC", "token": 0, "total": "138.898455", "hold": "138.312496", "entryNtl": "0.0"}], "tokenToAvailableAfterMaintenance": [[0, "0.585959"]]}
