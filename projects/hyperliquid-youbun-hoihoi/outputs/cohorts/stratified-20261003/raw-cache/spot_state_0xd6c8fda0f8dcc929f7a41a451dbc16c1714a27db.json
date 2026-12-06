@@ -1,1 +1,1 @@
-{"balances": [{"coin": "USDC", "token": 0, "total": "1915.32285577", "hold": "1915.32285577", "entryNtl": "0.0"}], "tokenToAvailableAfterMaintenance": [[0, "1640.32285577"]]}
+{"balances": [{"coin": "USDC", "token": 0, "total": "7052.81161121", "hold": "2379.135", "entryNtl": "0.0"}, {"coin": "UETH", "token": 221, "total": "0.180191454", "hold": "0.0", "entryNtl": "231.53166227"}], "tokenToAvailableAfterMaintenance": [[0, "6755.41973621"]]}
