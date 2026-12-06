@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-06T22:14:47.141309+00:00",
+  "minimum_successful_jst_observation_days": 7,
+  "decision_policy": "report only; never replace, merge, promote, trade, or notify automatically",
+  "current": {
+    "cohort_id": "current",
+    "registry_wallets": 100,
+    "pool_wallets": 200,
+    "sample_wallets": 30,
+    "duplicates": 0,
+    "sample_duplicates": 0,
+    "complete_histories": 91,
+    "incomplete_histories": 9,
+    "status_counts": {
+      "ACTIVE": 30,
+      "EXCLUDED": 27,
+      "INACTIVE": 43
+    },
+    "successful_observation_days": {
+      "0": 9,
+      "4": 3,
+      "20": 1,
+      "23": 8,
+      "45": 79
+    },
+    "bot_suspected": 27,
+    "mm_suspected": 9,
+    "farm_suspected": 0,
+    "arbitrage_suspected": 1,
+    "small_alt_core": 2,
+    "valid_candidates": 30,
+    "elapsed_ready_candidates": 30,
+    "observation_ready_candidates": 30,
+    "active_wallets": 30,
+    "active_sample_mismatch": 0,
+    "structural_gate": "PASS",
+    "promotion_gate": "READY_FOR_HUMAN_REVIEW"
+  },
+  "shadow": {
+    "cohort_id": "stratified-20261003",
+    "registry_wallets": 100,
+    "pool_wallets": 200,
+    "sample_wallets": 32,
+    "duplicates": 0,
+    "sample_duplicates": 0,
+    "complete_histories": 98,
+    "incomplete_histories": 2,
+    "status_counts": {
+      "ACTIVE": 32,
+      "EXCLUDED": 21,
+      "INACTIVE": 47
+    },
+    "successful_observation_days": {
+      "0": 1,
+      "1": 1,
+      "23": 1,
+      "26": 1,
+      "46": 96
+    },
+    "bot_suspected": 19,
+    "mm_suspected": 3,
+    "farm_suspected": 4,
+    "arbitrage_suspected": 0,
+    "small_alt_core": 7,
+    "valid_candidates": 32,
+    "elapsed_ready_candidates": 32,
+    "observation_ready_candidates": 32,
+    "active_wallets": 32,
+    "active_sample_mismatch": 0,
+    "structural_gate": "PASS",
+    "promotion_gate": "READY_FOR_HUMAN_REVIEW"
+  },
+  "shadow_minus_current": {
+    "complete_histories": 7,
+    "incomplete_histories": -7,
+    "bot_suspected": -8,
+    "mm_suspected": -6,
+    "farm_suspected": 4,
+    "small_alt_core": 5,
+    "valid_candidates": 2
+  },
+  "replacement_gate": "READY_FOR_HUMAN_REVIEW"
+}
