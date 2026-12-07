@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T00:05:32.197024+00:00",
-  "sample_version": "sample_20261206",
+  "generated_at": "2026-12-07T00:14:43.308859+00:00",
+  "sample_version": "sample_20261207",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
     "inactive": 47,
-    "bot_suspected": 19,
-    "mm_suspected": 3,
+    "bot_suspected": 20,
+    "mm_suspected": 4,
     "arbitrage_suspected": 0,
     "farm_suspected": 4,
     "capped_fill_histories": 2,
@@ -17,8 +17,8 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 30,
-      "low": 54,
+      "high": 31,
+      "low": 53,
       "medium": 16
     },
     "size_bands": {
@@ -27,22 +27,22 @@
       "unknown": 45
     },
     "symbol_profiles": {
-      "btc_eth_core": 12,
-      "small_alt_core": 7,
+      "btc_eth_core": 11,
+      "small_alt_core": 10,
       "unknown": 45,
-      "alt_core": 36
+      "alt_core": 34
     },
     "activity_time_bands": {
-      "jst_00_05": 13,
-      "jst_12_17": 9,
+      "jst_00_05": 12,
+      "jst_12_17": 11,
       "unknown": 45,
-      "jst_06_11": 19,
+      "jst_06_11": 18,
       "jst_18_23": 14
     },
     "active_days_bands": {
-      "11_plus": 32,
+      "11_plus": 33,
       "none": 45,
-      "4_10": 12,
+      "4_10": 11,
       "1_3": 11
     },
     "leaderboard_rank_bands": {
@@ -54,17 +54,17 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "8c1d7177976a2d653513952e2d223f2d5c06999049ff7519311223e46996a617",
+  "market_snapshot_version": "b2467ba5c25e1ce594f0a3e4acc7612518df3c134246563edfaa56357fbb9093",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
-  "active_sample_wallets": 32,
+  "active_sample_wallets": 31,
   "pool_quality": {
     "wallets": 100,
     "duplicates": 0,
     "inactive": 47,
-    "bot_suspected": 19,
-    "mm_suspected": 3,
+    "bot_suspected": 20,
+    "mm_suspected": 4,
     "arbitrage_suspected": 0,
     "farm_suspected": 4,
     "capped_fill_histories": 2,
@@ -75,8 +75,8 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 30,
-      "low": 54,
+      "high": 31,
+      "low": 53,
       "medium": 16
     },
     "size_bands": {
@@ -85,22 +85,22 @@
       "unknown": 45
     },
     "symbol_profiles": {
-      "btc_eth_core": 12,
-      "small_alt_core": 7,
+      "btc_eth_core": 11,
+      "small_alt_core": 10,
       "unknown": 45,
-      "alt_core": 36
+      "alt_core": 34
     },
     "activity_time_bands": {
-      "jst_00_05": 13,
-      "jst_12_17": 9,
+      "jst_00_05": 12,
+      "jst_12_17": 11,
       "unknown": 45,
-      "jst_06_11": 19,
+      "jst_06_11": 18,
       "jst_18_23": 14
     },
     "active_days_bands": {
-      "11_plus": 32,
+      "11_plus": 33,
       "none": 45,
-      "4_10": 12,
+      "4_10": 11,
       "1_3": 11
     },
     "leaderboard_rank_bands": {
