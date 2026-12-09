@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T22:50:30.378810+00:00",
-  "sample_version": "sample_20261207",
+  "generated_at": "2026-12-09T01:57:37.034640+00:00",
+  "sample_version": "sample_20261209",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
-    "inactive": 43,
-    "bot_suspected": 28,
+    "inactive": 44,
+    "bot_suspected": 29,
     "mm_suspected": 9,
-    "arbitrage_suspected": 2,
+    "arbitrage_suspected": 1,
     "farm_suspected": 0,
     "capped_fill_histories": 9,
     "large_share": 0.01,
@@ -17,34 +17,34 @@
       "official_leaderboard": 63
     },
     "frequency_bands": {
-      "low": 52,
-      "high": 31,
-      "medium": 17
+      "low": 53,
+      "high": 32,
+      "medium": 15
     },
     "size_bands": {
-      "small": 18,
-      "unknown": 41,
+      "small": 19,
+      "unknown": 40,
       "medium": 40,
       "large": 1
     },
     "symbol_profiles": {
-      "btc_eth_core": 24,
+      "btc_eth_core": 25,
       "unknown": 41,
-      "alt_core": 31,
+      "alt_core": 30,
       "small_alt_core": 4
     },
     "activity_time_bands": {
-      "jst_12_17": 6,
-      "unknown": 41,
+      "jst_12_17": 8,
+      "unknown": 40,
       "jst_18_23": 17,
-      "jst_06_11": 20,
+      "jst_06_11": 19,
       "jst_00_05": 16
     },
     "active_days_bands": {
-      "4_10": 15,
-      "none": 41,
-      "11_plus": 32,
-      "1_3": 12
+      "4_10": 19,
+      "none": 40,
+      "11_plus": 30,
+      "1_3": 11
     },
     "leaderboard_rank_bands": {
       "not_ranked": 37,
@@ -55,18 +55,18 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "537b7ce2774ddb25c9055b3bba835a7db2a3f7813c35a79ea3ff87c6de0acb3b",
+  "market_snapshot_version": "825ab9ee8daa9cb87febf4438f34d363aed82f714e270f60ebb7d115525aecda",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
-  "active_sample_wallets": 29,
+  "active_sample_wallets": 27,
   "pool_quality": {
     "wallets": 100,
     "duplicates": 0,
-    "inactive": 43,
-    "bot_suspected": 28,
+    "inactive": 44,
+    "bot_suspected": 29,
     "mm_suspected": 9,
-    "arbitrage_suspected": 2,
+    "arbitrage_suspected": 1,
     "farm_suspected": 0,
     "capped_fill_histories": 9,
     "large_share": 0.01,
@@ -76,34 +76,34 @@
       "official_leaderboard": 63
     },
     "frequency_bands": {
-      "low": 52,
-      "high": 31,
-      "medium": 17
+      "low": 53,
+      "high": 32,
+      "medium": 15
     },
     "size_bands": {
-      "small": 18,
-      "unknown": 41,
+      "small": 19,
+      "unknown": 40,
       "medium": 40,
       "large": 1
     },
     "symbol_profiles": {
-      "btc_eth_core": 24,
+      "btc_eth_core": 25,
       "unknown": 41,
-      "alt_core": 31,
+      "alt_core": 30,
       "small_alt_core": 4
     },
     "activity_time_bands": {
-      "jst_12_17": 6,
-      "unknown": 41,
+      "jst_12_17": 8,
+      "unknown": 40,
       "jst_18_23": 17,
-      "jst_06_11": 20,
+      "jst_06_11": 19,
       "jst_00_05": 16
     },
     "active_days_bands": {
-      "4_10": 15,
-      "none": 41,
-      "11_plus": 32,
-      "1_3": 12
+      "4_10": 19,
+      "none": 40,
+      "11_plus": 30,
+      "1_3": 11
     },
     "leaderboard_rank_bands": {
       "not_ranked": 37,
