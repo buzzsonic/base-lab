@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T07:38:47.295752+00:00",
-  "sample_version": "sample_20261210",
+  "generated_at": "2026-12-11T09:15:12.994093+00:00",
+  "sample_version": "sample_20261211",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
@@ -17,9 +17,9 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 32,
+      "high": 31,
       "low": 54,
-      "medium": 14
+      "medium": 15
     },
     "size_bands": {
       "medium": 37,
@@ -27,23 +27,23 @@
       "unknown": 47
     },
     "symbol_profiles": {
-      "btc_eth_core": 11,
+      "btc_eth_core": 13,
       "small_alt_core": 9,
       "unknown": 47,
-      "alt_core": 33
+      "alt_core": 31
     },
     "activity_time_bands": {
-      "jst_00_05": 10,
-      "jst_12_17": 10,
+      "jst_00_05": 11,
+      "jst_12_17": 9,
       "unknown": 47,
-      "jst_06_11": 18,
-      "jst_18_23": 15
+      "jst_06_11": 19,
+      "jst_18_23": 14
     },
     "active_days_bands": {
       "11_plus": 31,
       "none": 47,
-      "4_10": 16,
-      "1_3": 6
+      "1_3": 8,
+      "4_10": 14
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
@@ -54,7 +54,7 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "0d76f2a403caef4357346ced1ef54870d756b9ac643a97ecc0d95b76bd584b7b",
+  "market_snapshot_version": "3b04463ab795149b9f57e2897ba682fe8e209bcbed8a65bb52dcbb0a0158fb2b",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
@@ -75,9 +75,9 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 32,
+      "high": 31,
       "low": 54,
-      "medium": 14
+      "medium": 15
     },
     "size_bands": {
       "medium": 37,
@@ -85,23 +85,23 @@
       "unknown": 47
     },
     "symbol_profiles": {
-      "btc_eth_core": 11,
+      "btc_eth_core": 13,
       "small_alt_core": 9,
       "unknown": 47,
-      "alt_core": 33
+      "alt_core": 31
     },
     "activity_time_bands": {
-      "jst_00_05": 10,
-      "jst_12_17": 10,
+      "jst_00_05": 11,
+      "jst_12_17": 9,
       "unknown": 47,
-      "jst_06_11": 18,
-      "jst_18_23": 15
+      "jst_06_11": 19,
+      "jst_18_23": 14
     },
     "active_days_bands": {
       "11_plus": 31,
       "none": 47,
-      "4_10": 16,
-      "1_3": 6
+      "1_3": 8,
+      "4_10": 14
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
