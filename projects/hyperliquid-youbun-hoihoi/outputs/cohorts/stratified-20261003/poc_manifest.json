@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T09:15:12.994093+00:00",
-  "sample_version": "sample_20261211",
+  "generated_at": "2026-12-12T09:35:11.919927+00:00",
+  "sample_version": "sample_20261212",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
     "inactive": 47,
-    "bot_suspected": 21,
-    "mm_suspected": 3,
+    "bot_suspected": 20,
+    "mm_suspected": 2,
     "arbitrage_suspected": 0,
     "farm_suspected": 4,
     "capped_fill_histories": 2,
@@ -18,8 +18,8 @@
     },
     "frequency_bands": {
       "high": 31,
-      "low": 54,
-      "medium": 15
+      "low": 56,
+      "medium": 13
     },
     "size_bands": {
       "medium": 37,
@@ -27,17 +27,17 @@
       "unknown": 47
     },
     "symbol_profiles": {
-      "btc_eth_core": 13,
-      "small_alt_core": 9,
+      "btc_eth_core": 12,
+      "small_alt_core": 10,
       "unknown": 47,
       "alt_core": 31
     },
     "activity_time_bands": {
-      "jst_00_05": 11,
-      "jst_12_17": 9,
+      "jst_00_05": 10,
+      "jst_12_17": 10,
       "unknown": 47,
-      "jst_06_11": 19,
-      "jst_18_23": 14
+      "jst_06_11": 15,
+      "jst_18_23": 18
     },
     "active_days_bands": {
       "11_plus": 31,
@@ -54,17 +54,17 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "3b04463ab795149b9f57e2897ba682fe8e209bcbed8a65bb52dcbb0a0158fb2b",
+  "market_snapshot_version": "5a90990c706af3457f6886d7a491af438a4969760e3c2da92b6198dc784f2003",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
-  "active_sample_wallets": 30,
+  "active_sample_wallets": 31,
   "pool_quality": {
     "wallets": 100,
     "duplicates": 0,
     "inactive": 47,
-    "bot_suspected": 21,
-    "mm_suspected": 3,
+    "bot_suspected": 20,
+    "mm_suspected": 2,
     "arbitrage_suspected": 0,
     "farm_suspected": 4,
     "capped_fill_histories": 2,
@@ -76,8 +76,8 @@
     },
     "frequency_bands": {
       "high": 31,
-      "low": 54,
-      "medium": 15
+      "low": 56,
+      "medium": 13
     },
     "size_bands": {
       "medium": 37,
@@ -85,17 +85,17 @@
       "unknown": 47
     },
     "symbol_profiles": {
-      "btc_eth_core": 13,
-      "small_alt_core": 9,
+      "btc_eth_core": 12,
+      "small_alt_core": 10,
       "unknown": 47,
       "alt_core": 31
     },
     "activity_time_bands": {
-      "jst_00_05": 11,
-      "jst_12_17": 9,
+      "jst_00_05": 10,
+      "jst_12_17": 10,
       "unknown": 47,
-      "jst_06_11": 19,
-      "jst_18_23": 14
+      "jst_06_11": 15,
+      "jst_18_23": 18
     },
     "active_days_bands": {
       "11_plus": 31,
