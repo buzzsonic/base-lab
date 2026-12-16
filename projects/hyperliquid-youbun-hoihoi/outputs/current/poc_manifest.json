@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T12:49:09.823430+00:00",
-  "sample_version": "sample_20261215",
+  "generated_at": "2026-12-16T07:43:59.234299+00:00",
+  "sample_version": "sample_20261216",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
     "inactive": 50,
     "bot_suspected": 28,
-    "mm_suspected": 8,
-    "arbitrage_suspected": 1,
+    "mm_suspected": 6,
+    "arbitrage_suspected": 2,
     "farm_suspected": 0,
     "capped_fill_histories": 9,
     "large_share": 0.01,
@@ -18,8 +18,8 @@
     },
     "frequency_bands": {
       "low": 56,
-      "high": 30,
-      "medium": 14
+      "medium": 14,
+      "high": 30
     },
     "size_bands": {
       "small": 18,
@@ -34,11 +34,11 @@
       "small_alt_core": 4
     },
     "activity_time_bands": {
-      "jst_18_23": 18,
+      "jst_18_23": 17,
       "unknown": 48,
-      "jst_00_05": 12,
+      "jst_00_05": 14,
       "jst_12_17": 6,
-      "jst_06_11": 16
+      "jst_06_11": 15
     },
     "active_days_bands": {
       "1_3": 8,
@@ -55,7 +55,7 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "13bae08e4b6c3b9768412d7c79a68e9eb60d2a2dbc980a4223c75e17eb04b7f3",
+  "market_snapshot_version": "6e484a648a46a3abb0383e54036328ffd9595ff2f5a618ae5f858a938c4e9bfa",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
@@ -65,8 +65,8 @@
     "duplicates": 0,
     "inactive": 50,
     "bot_suspected": 28,
-    "mm_suspected": 8,
-    "arbitrage_suspected": 1,
+    "mm_suspected": 6,
+    "arbitrage_suspected": 2,
     "farm_suspected": 0,
     "capped_fill_histories": 9,
     "large_share": 0.01,
@@ -77,8 +77,8 @@
     },
     "frequency_bands": {
       "low": 56,
-      "high": 30,
-      "medium": 14
+      "medium": 14,
+      "high": 30
     },
     "size_bands": {
       "small": 18,
@@ -93,11 +93,11 @@
       "small_alt_core": 4
     },
     "activity_time_bands": {
-      "jst_18_23": 18,
+      "jst_18_23": 17,
       "unknown": 48,
-      "jst_00_05": 12,
+      "jst_00_05": 14,
       "jst_12_17": 6,
-      "jst_06_11": 16
+      "jst_06_11": 15
     },
     "active_days_bands": {
       "1_3": 8,
