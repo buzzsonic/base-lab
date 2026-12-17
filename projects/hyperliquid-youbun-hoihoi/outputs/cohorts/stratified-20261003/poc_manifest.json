@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T00:05:33.134471+00:00",
-  "sample_version": "sample_20261217",
+  "generated_at": "2026-12-17T22:05:23.646897+00:00",
+  "sample_version": "sample_20261218",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
@@ -27,23 +27,23 @@
       "unknown": 50
     },
     "symbol_profiles": {
-      "btc_eth_core": 13,
-      "small_alt_core": 10,
+      "btc_eth_core": 12,
+      "small_alt_core": 9,
       "unknown": 50,
-      "alt_core": 27
+      "alt_core": 29
     },
     "activity_time_bands": {
       "jst_00_05": 13,
-      "jst_12_17": 7,
+      "jst_12_17": 8,
       "unknown": 50,
       "jst_06_11": 15,
-      "jst_18_23": 15
+      "jst_18_23": 14
     },
     "active_days_bands": {
       "11_plus": 31,
       "none": 50,
-      "4_10": 12,
-      "1_3": 7
+      "4_10": 10,
+      "1_3": 9
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
@@ -54,7 +54,7 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "1f261697eeb92f282beb0188e0bdcf7176e86ee131136a5858ab318bf0777f1e",
+  "market_snapshot_version": "9549fad648cd2a844c42de5ebf5aafb1ffab131c25e37661de7487b973c453f9",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
@@ -85,23 +85,23 @@
       "unknown": 50
     },
     "symbol_profiles": {
-      "btc_eth_core": 13,
-      "small_alt_core": 10,
+      "btc_eth_core": 12,
+      "small_alt_core": 9,
       "unknown": 50,
-      "alt_core": 27
+      "alt_core": 29
     },
     "activity_time_bands": {
       "jst_00_05": 13,
-      "jst_12_17": 7,
+      "jst_12_17": 8,
       "unknown": 50,
       "jst_06_11": 15,
-      "jst_18_23": 15
+      "jst_18_23": 14
     },
     "active_days_bands": {
       "11_plus": 31,
       "none": 50,
-      "4_10": 12,
-      "1_3": 7
+      "4_10": 10,
+      "1_3": 9
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
