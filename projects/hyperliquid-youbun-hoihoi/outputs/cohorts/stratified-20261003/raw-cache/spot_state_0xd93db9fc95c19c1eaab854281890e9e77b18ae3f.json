@@ -1,1 +1,1 @@
-{"balances": [{"coin": "USDC", "token": 0, "total": "147033.10253174", "hold": "144049.974809", "entryNtl": "0.0"}, {"coin": "HYPE", "token": 150, "total": "0.0000006", "hold": "0.0", "entryNtl": "0.00003641"}], "tokenToAvailableAfterMaintenance": [[0, "2983.12772274"]]}
+{"balances": [{"coin": "USDC", "token": 0, "total": "172763.05394174", "hold": "0.0", "entryNtl": "0.0"}, {"coin": "HYPE", "token": 150, "total": "10023.6414336", "hold": "0.0", "entryNtl": "636651.49209581"}], "tokenToAvailableAfterMaintenance": [[0, "172763.05394174"]]}
