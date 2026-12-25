@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:55:35.220763+00:00",
-  "sample_version": "sample_20261225",
+  "generated_at": "2026-12-25T22:55:48.807045+00:00",
+  "sample_version": "sample_20261226",
   "quality": {
     "wallets": 100,
     "duplicates": 0,
@@ -17,13 +17,13 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 25,
-      "low": 56,
-      "medium": 19
+      "medium": 20,
+      "high": 24,
+      "low": 56
     },
     "size_bands": {
-      "medium": 31,
-      "small": 18,
+      "medium": 30,
+      "small": 19,
       "unknown": 50,
       "large": 1
     },
@@ -41,10 +41,10 @@
       "jst_06_11": 13
     },
     "active_days_bands": {
-      "4_10": 15,
+      "4_10": 16,
       "11_plus": 26,
       "none": 50,
-      "1_3": 9
+      "1_3": 8
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
@@ -55,7 +55,7 @@
     }
   },
   "mode": "observe",
-  "market_snapshot_version": "c8f178ec0962769a242a5a88d7204296177759ce4ab7dfd47ec4de39301685a6",
+  "market_snapshot_version": "7a109b99bb7afbac9208ee74c5cd89225e9100b12491554f57bca6594d81a06d",
   "candidate_wallets": 100,
   "discovery_pool_wallets": 200,
   "refreshed_pool_wallets": 100,
@@ -76,13 +76,13 @@
       "public_trade_stream": 40
     },
     "frequency_bands": {
-      "high": 25,
-      "low": 56,
-      "medium": 19
+      "medium": 20,
+      "high": 24,
+      "low": 56
     },
     "size_bands": {
-      "medium": 31,
-      "small": 18,
+      "medium": 30,
+      "small": 19,
       "unknown": 50,
       "large": 1
     },
@@ -100,10 +100,10 @@
       "jst_06_11": 13
     },
     "active_days_bands": {
-      "4_10": 15,
+      "4_10": 16,
       "11_plus": 26,
       "none": 50,
-      "1_3": 9
+      "1_3": 8
     },
     "leaderboard_rank_bands": {
       "top_10pct": 19,
