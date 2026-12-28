@@ -2,11 +2,6 @@ name: Coin Scout
 
 on:
   workflow_dispatch:
-  schedule:
-    # 8:00 JST / 20:00 JST
-    - cron: "0 23 * * *"
-    - cron: "0 11 * * *"
-
 concurrency:
   group: coin-scout-digest
   cancel-in-progress: false
