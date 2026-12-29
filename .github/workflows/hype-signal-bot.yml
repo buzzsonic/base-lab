@@ -12,17 +12,6 @@ on:
           - both
           - scalp
           - swing
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/hype-signal-bot.yml"
-      - "projects/hype-signal-bot/**"
-      - "shared/**"
-  schedule:
-    - cron: "*/5 * * * *"
-    - cron: "3 */4 * * *"
-
 permissions:
   contents: read
 
