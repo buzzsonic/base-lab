@@ -39,10 +39,7 @@ jobs:
       - name: Install requests
         run: pip install requests
 
-      - name: Check coverage and notify on shortfall
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      - name: Check coverage
         run: |
           python research/cohort_coverage.py \
-            --file "${GITHUB_WORKSPACE}/_databranch/coin-scout/data/cohorts.jsonl" \
-            --notify
+            --file "${GITHUB_WORKSPACE}/_databranch/coin-scout/data/cohorts.jsonl"
