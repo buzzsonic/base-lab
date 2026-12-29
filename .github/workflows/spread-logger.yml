@@ -63,8 +63,7 @@ jobs:
       - name: Run spread logger
         env:
           PYTHONPATH: ${{ github.workspace }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          DRY_RUN: "false"
+          DRY_RUN: "true"
         run: python -m src.main
 
       - name: Commit data and state to data branch
