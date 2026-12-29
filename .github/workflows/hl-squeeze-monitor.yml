@@ -1,13 +1,6 @@
 name: HL Squeeze Monitor
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
-  push:
-    branches: [main]
-    paths:
-      - "projects/hl-squeeze-monitor/**"
-      - ".github/workflows/hl-squeeze-monitor.yml"
 permissions:
   contents: read
 concurrency:
