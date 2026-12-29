@@ -44,8 +44,7 @@ jobs:
       - name: Collect all watched markets
         env:
           PYTHONPATH: ${{ github.workspace }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          DRY_RUN: "false"
+          DRY_RUN: "true"
           STATE_ALERTS_ENABLED: "true"
           LOGIC_VERSION: "observability-v2.1"
         run: python -m src.collector
